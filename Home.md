@@ -1,1 +1,1 @@
-Welcome to the ft_printf21 wiki!
+Реализация встроенной функции языка C printf
